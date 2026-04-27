@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style_cadastro.css">
+    <script src="../js/cadastro_paciente.js"defer></script>
+    <title>Controle de Pacientes</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">Principal</a>
+            <a href="./cadastrar_paciente.html">Cadastrar Pacientes</a>
+            <a href="./listar_paciente.html">Listar Pacientes</a>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h1>
+                Sistema de Controle de Pacientes  
+            </h1>
+        </article>
+          <form>
+            <label for="nome">Nome do paciente: </label><br>
+            <input type="text" id="nome"><br><br>
+            <label for="peso">Peso do paciente: </label><br>
+            <input type="text" id="peso"><br><br>
+            <label for="altura">Altura do paciente: </label><br>
+            <input type="text" id="altura"><br><br>
+            <button id="btn-cadastrar">Cadastrar</button><br><br>
+        </form>
+        <div id="resposta">
+        </div>
+    </main>
+</body>
+</html>
